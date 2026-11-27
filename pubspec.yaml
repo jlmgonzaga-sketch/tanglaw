@@ -1,0 +1,72 @@
+name: tanglaw
+# Internal project name.
+
+description: "A new Flutter project."
+# Short description, no effect on the app.
+
+publish_to: 'none'
+# Blocks publishing to pub.dev.
+
+# App version
+version: 1.0.0+1
+# 1.0.0 = visible version. +1 = build number.
+
+# Required Dart version
+environment:
+  sdk: ^3.12.2
+  # Minimum Dart SDK version.
+
+# App packages
+dependencies:
+  flutter:
+    sdk: flutter
+  # Core framework, required.
+
+  supabase_flutter: ^2.17.1
+  flutter_dotenv: ^5.2.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  # iOS-style icons. Not used in any file yet.
+
+  # Fonts
+  google_fonts: ^6.2.1
+  # Used in: signup.dart, login.dart, contact.dart, functions.dart,
+  # app_nav.dart, trans_seals.dart (GoogleFonts.montserrat in all).
+
+  # Maps
+  flutter_map: ^7.0.2
+  # Map widget. Not used in any file yet — likely for a future lighthouse map.
+
+  flutter_map_cancellable_tile_provider: ^3.0.2
+  # Faster map tile loading. Not used yet.
+
+  latlong2: ^0.9.1
+  # Lat/long helper for flutter_map. Not used yet.
+
+# Development tools
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    # For tests. No test files yet, dev-only.
+
+  # Code quality
+  flutter_lints: ^6.0.0
+  # Flags issues like deprecated code — caught the `value:` warnings
+  # in signup.dart.
+
+# Flutter settings
+flutter:
+
+  # Enable Material icons
+  uses-material-design: true
+  # Used in: signup.dart, login.dart, app_nav.dart, functions.dart,
+  # trans_seals.dart — powers all Icons.xyz (badge, lock, menu, shield, etc.)
+
+  # App images/assets
+  assets:
+     - .env
+     - assets/images/lighthouseboy.jpg
+  # needed by: signup.dart & login.dart (_SealLogo),
+  # trans_seals.dart (_SealLogo, shared by contact.dart/functions.dart),
+  # functions.dart (_FunctionSeal).
